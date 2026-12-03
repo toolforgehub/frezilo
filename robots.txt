@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frezilo.pages.dev/sitemap.xml
