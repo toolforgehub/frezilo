@@ -8,7 +8,7 @@ function countWords(value){
  return (value.trim().match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)||[]).length;
 }
 function updateCounts(){
- const value=t.value,words=countWords(value),sentences=(value.match(/[.!?]+(?=\\s|$)/g)||[]).length;
+ const value=t.value,words=countWords(value),sentences=(value.match(/[.!?]+(?=\s|$)/g)||[]).length;
  const chars=typeof Intl.Segmenter==='function'?[...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(value)].length:value.length;
  o.textContent=words+' words · '+chars+' characters · '+sentences+' sentences · '+(words?Math.max(1,Math.ceil(words/200)):0)+' min read';
 }
