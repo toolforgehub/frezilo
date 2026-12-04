@@ -3,7 +3,7 @@ const t=document.getElementById('txt'),out=document.getElementById('out');
 t.addEventListener('input',()=>{
  const value=t.value;
  const characters=typeof Intl.Segmenter==='function'?[...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(value)].length:value.length;
- const withoutSpaces=value.replace(/[\\s\\uFEFF\\xA0]/g,'');
+ const withoutSpaces=value.replace(/[\s\uFEFF\xA0]/g,'');
  const compact=typeof Intl.Segmenter==='function'?[...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(withoutSpaces)].length:withoutSpaces.length;
  out.textContent=characters+' characters · '+compact+' without spaces';
 });
