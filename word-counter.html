@@ -5,7 +5,7 @@ function countWords(value){
  if(typeof Intl.Segmenter==='function'){
   return [...new Intl.Segmenter(undefined,{granularity:'word'}).segment(value)].filter(x=>x.isWordLike).length;
  }
- return (value.trim().match(/[\\p{L}\\p{N}]+(?:['’][\\p{L}\\p{N}]+)*/gu)||[]).length;
+ return (value.trim().match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)||[]).length;
 }
 function updateCounts(){
  const value=t.value,words=countWords(value),sentences=(value.match(/[.!?]+(?=\\s|$)/g)||[]).length;
