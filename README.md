@@ -9,6 +9,7 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 - Framework preset: `None`
 - Build command: leave empty
 - Build output directory: `.` (the repository root)
+- Production URL: `https://frezilo.pages.dev`
 
 ## Current tools
 
@@ -34,16 +35,40 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 - JSON Formatter & Validator
 - URL Slug Generator
 
-## Launch and SEO checklist
+## Design and accessibility
 
-- Test every tool on desktop and mobile, including file format and edge cases.
-- Verify the deployed Pages URL, canonical URLs, `robots.txt` and `sitemap.xml`.
-- Add the site to Google Search Console and submit `https://frezilo.pages.dev/sitemap.xml` after deployment.
-- Monitor indexed pages, impressions, clicks and search queries in Search Console; prioritize pages with impressions but low click-through rate.
-- Write genuinely useful, original explanations and FAQs for each tool. Avoid keyword stuffing, doorway pages and mass-produced near-duplicate pages.
-- Earn relevant links through useful resources and legitimate outreach; do not buy spam backlinks.
-- Review the privacy policy against actual hosting, advertising, analytics and consent services enabled.
-- Do not add advertising scripts until the required privacy and consent disclosures are ready and the actual publisher code is available.
+- Responsive glass-style interface with shared navigation and footer.
+- Searchable tool directory with categories.
+- Keyboard focus styles, skip links, semantic landmarks and reduced-motion support.
+- Custom SVG favicon, web manifest and a branded 404 page.
+- No external UI framework, font download or JavaScript dependency is required.
+
+## Validation
+
+A GitHub Actions workflow runs `node scripts/check-site.mjs` on pushes and pull requests to `main`. It checks page titles, descriptions, viewport metadata, canonical URLs, local references, JSON-LD syntax, inline JavaScript syntax, sitemap entries and tool links.
+
+Run the same check locally with Node.js 20 or newer:
+
+```bash
+node scripts/check-site.mjs
+```
+
+## SEO and launch checklist
+
+- Confirm the latest Cloudflare Pages deployment is successful and the public pages.dev site serves the current commit.
+- Test every tool on desktop and mobile, especially image input/output formats and calculation edge cases.
+- Verify the deployed canonical URLs, `robots.txt`, `sitemap.xml`, favicon and custom 404 page.
+- Add the site to Google Search Console and submit `https://frezilo.pages.dev/sitemap.xml`.
+- Monitor Page Indexing, Core Web Vitals, impressions, clicks and search queries in Search Console.
+- Improve pages using real query data. Create genuinely helpful original examples and explanations; avoid keyword stuffing, doorway pages and mass-produced near-duplicate content.
+- Earn relevant links through useful resources and legitimate outreach. Do not buy spam backlinks or use automated link schemes.
+- Keep page titles and descriptions accurate and unique.
+
+## Privacy and advertising
+
+The current tools are designed to process their inputs in the browser. The hosting provider may still process technical delivery and security information; see `privacy.html`.
+
+No advertising publisher script is included. Before adding an ad network, update the privacy and consent information and review the Content Security Policy in `_headers` so only the required, verified provider origins are allowed. Do not weaken the policy broadly or add unknown scripts.
 
 ## Contact and support
 
