@@ -1,0 +1,16 @@
+{
+  "name": "FreeZilo – Free Online Tools",
+  "short_name": "FreeZilo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#091525",
+  "theme_color": "#091525",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
