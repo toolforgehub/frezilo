@@ -19,6 +19,7 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 ### Calculators
 - Percentage Calculator
 - Age Calculator
+- Unit Converter
 
 ### Security
 - Password Generator
