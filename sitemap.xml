@@ -1,19 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://frezilo.pages.dev/</loc></url>
-<url><loc>https://frezilo.pages.dev/about.html</loc></url>
-<url><loc>https://frezilo.pages.dev/contact.html</loc></url>
-<url><loc>https://frezilo.pages.dev/privacy.html</loc></url>
-<url><loc>https://frezilo.pages.dev/terms.html</loc></url>
-<url><loc>https://frezilo.pages.dev/word-counter.html</loc></url>
-<url><loc>https://frezilo.pages.dev/character-counter.html</loc></url>
-<url><loc>https://frezilo.pages.dev/case-converter.html</loc></url>
-<url><loc>https://frezilo.pages.dev/text-cleaner.html</loc></url>
-<url><loc>https://frezilo.pages.dev/json-formatter.html</loc></url>
-<url><loc>https://frezilo.pages.dev/slug-generator.html</loc></url>
-<url><loc>https://frezilo.pages.dev/image-compressor.html</loc></url>
-<url><loc>https://frezilo.pages.dev/image-resizer.html</loc></url>
-<url><loc>https://frezilo.pages.dev/percentage-calculator.html</loc></url>
-<url><loc>https://frezilo.pages.dev/password-generator.html</loc></url>
-<url><loc>https://frezilo.pages.dev/age-calculator.html</loc></url>
-<url><loc>https://frezilo.pages.dev/unit-converter.html</loc></url>\n</urlset>
+  <url><loc>https://frezilo.pages.dev/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/about.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/contact.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/terms.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/word-counter.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/character-counter.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/case-converter.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/text-cleaner.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/json-formatter.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/slug-generator.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/image-compressor.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/image-resizer.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/percentage-calculator.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/password-generator.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/age-calculator.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://frezilo.pages.dev/unit-converter.html</loc><lastmod>2026-12-23</lastmod></url>
+</urlset>
