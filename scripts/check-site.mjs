@@ -26,7 +26,8 @@ for (const file of htmlFiles) {
   check(/<h1\b/i.test(html), file + ": one or more H1 headings");
   if (file !== "404.html") {
     const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
-    check(canonical === "https://frezilo.pages.dev/" + (file === "index.html" ? "" : file), file + ": canonical URL");
+    const expectedPath = file === "index.html" ? "" : file.replace(/\.html$/, "");
+    check(canonical === "https://frezilo.pages.dev/" + expectedPath, file + ": canonical URL");
     check(!/name="robots"\s+content="[^"]*noindex/i.test(html), file + ": indexable page");
   }
   const scriptTags = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)];
@@ -42,13 +43,15 @@ for (const file of htmlFiles) {
   const links = [...html.matchAll(/(?:href|src)="(\/[^"#?]*)/gi)].map((match) => match[1]);
   for (const urlPath of links) {
     if (urlPath === "/") continue;
-    const target = path.join(root, decodeURIComponent(urlPath.replace(/^\//, "")));
-    check(existsSync(target), file + ": local asset/link " + urlPath);
+    const relative = decodeURIComponent(urlPath.replace(/^\//, ""));
+    const target = path.join(root, relative);
+    const cleanHtmlTarget = path.join(root, relative + ".html");
+    check(existsSync(target) || (!path.extname(relative) && existsSync(cleanHtmlTarget)), file + ": local asset/link " + urlPath);
   }
 }
 
 const homepage = readFileSync(path.join(root, "index.html"), "utf8");
-for (const tool of toolPages) check(homepage.includes('href="/' + tool + '"'), "homepage links to " + tool);
+for (const tool of toolPages) check(homepage.includes('href="/' + tool.replace(/\.html$/, "") + '"'), "homepage links to " + tool);
 
 const sitemap = readFileSync(path.join(root, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>(https:\/\/frezilo\.pages\.dev\/[^<]*)<\/loc>/g)].map((m) => m[1]);
@@ -57,10 +60,11 @@ check(sitemapUrls.length === new Set(sitemapUrls).size, "sitemap has no duplicat
 for (const url of sitemapUrls) {
   const pathname = new URL(url).pathname;
   const target = pathname === "/" ? "index.html" : pathname.slice(1);
-  check(existsSync(path.join(root, target)), "sitemap target exists: " + pathname);
+  const cleanHtmlTarget = path.join(root, target + ".html");
+  check(existsSync(path.join(root, target)) || (!path.extname(target) && existsSync(cleanHtmlTarget)), "sitemap target exists: " + pathname);
 }
 check(sitemapUrls.includes("https://frezilo.pages.dev/"), "homepage included in sitemap");
-check(toolPages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file)), "all 12 tool pages included in sitemap");
+check(toolPages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/, ""))), "all 12 tool pages included in sitemap");
 
 const robots = readFileSync(path.join(root, "robots.txt"), "utf8");
 check(robots.includes("Sitemap: https://frezilo.pages.dev/sitemap.xml"), "robots.txt references sitemap");
