@@ -1,5 +1,7 @@
 # FreeZilo
 
+Official website: [https://frezilo.pages.dev/](https://frezilo.pages.dev/)
+
 FreeZilo is a static website with free browser-based image, text, calculator, security and developer utilities.
 
 ## Cloudflare Pages deployment
