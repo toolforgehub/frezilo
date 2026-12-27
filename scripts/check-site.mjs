@@ -13,6 +13,8 @@ const toolPages = [
   "age-calculator.html", "unit-converter.html", "password-generator.html",
   "word-counter.html", "character-counter.html", "case-converter.html",
   "text-cleaner.html", "json-formatter.html", "slug-generator.html",
+  "qr-code-generator.html", "image-cropper.html", "emi-calculator.html",
+  "typing-speed-test.html", "color-palette-generator.html", "csv-json-converter.html",
 ];
 
 function check(condition, message) {
@@ -80,7 +82,7 @@ for (const url of sitemapUrls) {
 check(sitemapUrls.includes("https://frezilo.pages.dev/"), "homepage included in sitemap");
 check(
   toolPages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))),
-  "all 12 tool pages included in sitemap"
+  "all 18 tool pages included in sitemap"
 );
 
 const robots = readFileSync(path.join(root, "robots.txt"), "utf8");
@@ -88,6 +90,8 @@ check(robots.includes("Sitemap: https://frezilo.pages.dev/sitemap.xml"), "robots
 check(existsSync(path.join(root, "style.css")), "shared stylesheet exists");
 check(existsSync(path.join(root, "favicon.svg")), "SVG favicon exists");
 check(existsSync(path.join(root, "favicon-96.png")), "96px PNG favicon exists");
+check(existsSync(path.join(root, "qrcode-generator.js")), "local QR code library exists");
+check(existsSync(path.join(root, "THIRD_PARTY_NOTICES.md")), "third-party license notice exists");
 
 const verificationFile = "google32aba6cf38a72642.html";
 if (existsSync(path.join(root, verificationFile))) {
