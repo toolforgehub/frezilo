@@ -191,3 +191,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .swatch span{background:rgba(0,0,0,.28);padding:4px 5px;border-radius:7px}
 .featured-tool{border-color:rgba(114,231,196,.38);background:linear-gradient(145deg,rgba(35,73,85,.78),rgba(12,27,47,.8))}
 @media(max-width:640px){.tool-controls{grid-template-columns:1fr}.result-grid,.typing-metrics{grid-template-columns:1fr 1fr}.palette-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.swatch{min-height:115px}}
+
+.split-downloads{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.split-downloads a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;border:1px solid rgba(114,231,196,.38);border-radius:12px;background:rgba(114,231,196,.09);color:var(--mint);font-weight:750;text-decoration:none}
+.split-downloads a:hover{background:rgba(114,231,196,.16)}
