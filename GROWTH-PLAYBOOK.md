@@ -6,7 +6,7 @@ This project is a static, browser-first toolbox. The goal is to attract visitors
 
 20 tools currently target distinct needs: PDF merging, PDF page splitting, image compression, image resizing, image cropping, percentage calculation, age calculation, unit conversion, EMI estimation, password generation, QR code creation, color palettes, typing speed practice, CSV/JSON conversion, word counting, character counting, case conversion, text cleanup, JSON formatting and URL slug generation.
 
-The six newer tools were chosen because current online-tools roundups and utility catalogues repeatedly feature QR generators, image crop/edit utilities, finance calculators and typing practice. This is directional market research, not verified keyword-volume data. Use Search Console query data to decide which topics deserve more work.
+The recently added tools were chosen because current online-tools roundups and utility catalogues repeatedly feature QR generators, image crop/edit utilities, finance calculators and typing practice. This is directional market research, not verified keyword-volume data. Use Search Console query data to decide which topics deserve more work.
 
 ## Published supporting guides
 
