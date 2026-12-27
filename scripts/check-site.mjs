@@ -93,7 +93,7 @@ for (const url of sitemapUrls) {
   check(existsSync(target), "sitemap target exists: " + pathname);
 }
 check(sitemapUrls.includes("https://frezilo.pages.dev/"), "homepage included in sitemap");
-check(guidePages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))), "all four guides included in sitemap");
+check(guidePages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))), "all five guides included in sitemap");
 check(
   toolPages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))),
   "all 20 tool pages included in sitemap"
