@@ -8,6 +8,15 @@ This project is a static, browser-first toolbox. The goal is to attract visitors
 
 The six newer tools were chosen because current online-tools roundups and utility catalogues repeatedly feature QR generators, image crop/edit utilities, finance calculators and typing practice. This is directional market research, not verified keyword-volume data. Use Search Console query data to decide which topics deserve more work.
 
+## Published supporting guides
+
+- `/qr-code-guide` — create and safely test QR codes.
+- `/image-cropping-guide` — choose image aspect ratios for common layouts.
+- `/csv-json-guide` — understand headers, quotes and file conversion.
+- `/emi-calculator-guide` — learn the reducing-balance EMI formula and its limits.
+
+Each guide links to a matching tool and related pages. Keep guides updated when tool behavior changes.
+
 ## Technical launch checklist
 
 1. Deploy the newest `main` commit to Cloudflare Pages. The configured output directory is the repository root (`.`), with no build command.
