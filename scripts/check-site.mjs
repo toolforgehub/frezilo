@@ -16,6 +16,10 @@ const toolPages = [
   "qr-code-generator.html", "image-cropper.html", "emi-calculator.html",
   "typing-speed-test.html", "color-palette-generator.html", "csv-json-converter.html",
 ];
+const guidePages = [
+  "qr-code-guide.html", "image-cropping-guide.html",
+  "csv-json-guide.html", "emi-calculator-guide.html",
+];
 
 function check(condition, message) {
   if (condition) pass(message);
@@ -70,6 +74,14 @@ for (const tool of toolPages) {
   check(homepage.includes('href="/' + cleanPath + '"'), "homepage links to " + cleanPath);
 }
 
+for (const file of guidePages) {
+  const canonicalPath = file.replace(/\.html$/i, "");
+  check(homepage.includes('href="/' + canonicalPath + '"'), "homepage links to guide " + canonicalPath);
+  const guide = readFileSync(path.join(root, file), "utf8");
+  check(guide.includes('"@type":"Article"'), file + ": Article structured data");
+  check(guide.includes("Try the matching free tool"), file + ": links to matching tool");
+}
+
 const sitemap = readFileSync(path.join(root, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>(https:\/\/frezilo\.pages\.dev\/[^<]*)<\/loc>/g)].map((m) => m[1]);
 check(sitemap.includes("<urlset") && sitemap.includes("</urlset>"), "valid sitemap wrapper");
@@ -80,6 +92,7 @@ for (const url of sitemapUrls) {
   check(existsSync(target), "sitemap target exists: " + pathname);
 }
 check(sitemapUrls.includes("https://frezilo.pages.dev/"), "homepage included in sitemap");
+check(guidePages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))), "all four guides included in sitemap");
 check(
   toolPages.every((file) => sitemapUrls.includes("https://frezilo.pages.dev/" + file.replace(/\.html$/i, ""))),
   "all 18 tool pages included in sitemap"
