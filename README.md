@@ -2,7 +2,7 @@
 
 Official website: [https://frezilo.pages.dev/](https://frezilo.pages.dev/)
 
-FreeZilo is a static website with free browser-based image, text, calculator, security and developer utilities.
+FreeZilo is a static website with 18 free browser-based tools for images, text, calculations, QR codes, design, finance and developer utilities.
 
 ## Cloudflare Pages deployment
 
@@ -18,11 +18,13 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 ### Image tools
 - Image Compressor
 - Image Resizer
+- Image Cropper
 
 ### Calculators
 - Percentage Calculator
 - Age Calculator
 - Unit Converter
+- EMI Calculator
 
 ### Security
 - Password Generator
@@ -32,10 +34,16 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 - Character Counter
 - Case Converter
 - Text Cleaner
+- Typing Speed Test
 
 ### Developer and SEO tools
 - JSON Formatter & Validator
 - URL Slug Generator
+- CSV to JSON Converter
+
+### Other utilities
+- QR Code Generator
+- Color Palette Generator
 
 ## Design and accessibility
 
@@ -43,7 +51,7 @@ FreeZilo is a static website with free browser-based image, text, calculator, se
 - Searchable tool directory with categories.
 - Keyboard focus styles, skip links, semantic landmarks and reduced-motion support.
 - Custom SVG favicon, web manifest and a branded 404 page.
-- No external UI framework, font download or JavaScript dependency is required.
+- No external UI framework, font download or runtime CDN is required. The QR code library is bundled locally; see `THIRD_PARTY_NOTICES.md` for its MIT license.
 
 ## Validation
 
@@ -58,6 +66,8 @@ node scripts/check-site.mjs
 ## SEO and launch checklist
 
 - Confirm the latest Cloudflare Pages deployment is successful and the public pages.dev site serves the current commit.
+- Check every new tool's input, output, copy/download action and mobile layout before promotion.
+- Use `GROWTH-PLAYBOOK.md` for a practical, policy-safe organic traffic and distribution workflow.
 - Test every tool on desktop and mobile, especially image input/output formats and calculation edge cases.
 - Verify the deployed canonical URLs, `robots.txt`, `sitemap.xml`, favicon and custom 404 page.
 - Add the site to Google Search Console and submit `https://frezilo.pages.dev/sitemap.xml`.
