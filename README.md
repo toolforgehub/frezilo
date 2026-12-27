@@ -75,6 +75,7 @@ node scripts/check-site.mjs
 - Confirm the latest Cloudflare Pages deployment is successful and the public pages.dev site serves the current commit.
 - Check every new tool's input, output, copy/download action and mobile layout before promotion.
 - Use `GROWTH-PLAYBOOK.md` for a practical, policy-safe organic traffic and distribution workflow.
+- Use `PROMOTION-STARTER.md` for ready-to-adapt social posts and campaign URLs.
 - Test every tool on desktop and mobile, especially image input/output formats and calculation edge cases.
 - Verify the deployed canonical URLs, `robots.txt`, `sitemap.xml`, favicon and custom 404 page.
 - Add the site to Google Search Console and submit `https://frezilo.pages.dev/sitemap.xml`.
