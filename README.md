@@ -45,10 +45,17 @@ FreeZilo is a static website with 18 free browser-based tools for images, text, 
 - QR Code Generator
 - Color Palette Generator
 
+### Practical guides
+- QR code creation guide
+- Image cropping and aspect-ratio guide
+- CSV and JSON conversion guide
+- EMI calculation guide
+
 ## Design and accessibility
 
 - Responsive glass-style interface with shared navigation and footer.
-- Searchable tool directory with categories.
+- Searchable 18-tool directory with categories and featured tool cards.
+- Four practical guides that link to their matching tools.
 - Keyboard focus styles, skip links, semantic landmarks and reduced-motion support.
 - Custom SVG favicon, web manifest and a branded 404 page.
 - No external UI framework, font download or runtime CDN is required. The QR code library is bundled locally; see `THIRD_PARTY_NOTICES.md` for its MIT license.
