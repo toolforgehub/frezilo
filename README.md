@@ -59,8 +59,8 @@ FreeZilo is a static website with 20 free browser-based tools for images, text, 
 ## Design and accessibility
 
 - Responsive glass-style interface with shared navigation and footer.
-- Searchable 18-tool directory with categories and featured tool cards.
-- Four practical guides that link to their matching tools.
+- Searchable 20-tool directory with categories and featured tool cards.
+- Five practical guides that link to their matching tools.
 - Keyboard focus styles, skip links, semantic landmarks and reduced-motion support.
 - Custom SVG favicon, web manifest and a branded 404 page.
 - No external UI framework, font download or runtime CDN is required. The QR code and PDF processing libraries are bundled locally; see `THIRD_PARTY_NOTICES.md` for their license notices.
