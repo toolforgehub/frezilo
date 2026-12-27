@@ -27,7 +27,7 @@
 <div class="wrap">
 <header class="top">
   <a class="logo" href="/" aria-label="FreeZilo home"><span class="logo-mark" aria-hidden="true">FZ</span><span>FreeZilo</span></a>
-  <nav aria-label="Main navigation"><a href="#tools">Explore tools</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
+  <nav aria-label="Main navigation"><a href="#tools">Explore tools</a><a href="#guides">Guides</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
 </header>
 <main id="main-content">
   <section class="hero" aria-labelledby="hero-title">
@@ -111,7 +111,17 @@
     </section>
     <p id="empty" class="notice" hidden>No matching tools found. Try a different search term.</p>
   </section>
-  <section class="notice" aria-labelledby="why-title">
+  
+<section id="guides" class="section" aria-labelledby="guides-title">
+  <div class="section-heading"><div><p class="muted">LEARN WITH FREEZILO</p><h2 id="guides-title">Practical guides & how-tos</h2></div><p class="results-count">Simple explanations for everyday tasks</p></div>
+  <div class="grid">
+    <a class="tool guide-card" href="/qr-code-guide"><b aria-hidden="true">▦</b><h3>How to Make a QR Code</h3><p>Learn how to create, test and share QR codes for links, Wi-Fi and text.</p><span class="tool-arrow">Read QR code guide ↗</span></a>
+    <a class="tool guide-card" href="/image-cropping-guide"><b aria-hidden="true">▧</b><h3>Image Cropping & Aspect Ratios</h3><p>Choose square, portrait and landscape crops for different image layouts.</p><span class="tool-arrow">Read image cropping guide ↗</span></a>
+    <a class="tool guide-card" href="/csv-json-guide"><b aria-hidden="true">{ }</b><h3>CSV to JSON Explained</h3><p>Understand headers, quoted fields and spreadsheet data conversion.</p><span class="tool-arrow">Read CSV and JSON guide ↗</span></a>
+    <a class="tool guide-card" href="/emi-calculator-guide"><b aria-hidden="true">৳</b><h3>EMI Formula & Loan Tenure</h3><p>Learn how monthly instalments and total interest estimates work.</p><span class="tool-arrow">Read EMI calculator guide ↗</span></a>
+  </div>
+</section>
+<section class="notice" aria-labelledby="why-title">
     <span class="category-tag">MADE TO BE USEFUL</span>
     <h2 id="why-title">A lightweight toolbox for everyday work</h2>
     <p>FreeZilo brings practical utilities together in one simple place. Supported tools process images, text and calculations directly in your browser, so you can complete common tasks without creating an account or installing an app.</p>
@@ -132,7 +142,7 @@
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const search=document.getElementById('search');
-const cards=[...document.querySelectorAll('.tool')];
+const cards=[...document.querySelectorAll('.tool:not(.guide-card)')];
 const groups=[...document.querySelectorAll('.tool-group')];
 const count=document.getElementById('results-count');
 const empty=document.getElementById('empty');
