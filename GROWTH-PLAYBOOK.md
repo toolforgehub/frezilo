@@ -4,12 +4,13 @@ This project is a static, browser-first toolbox. The goal is to attract visitors
 
 ## What is live in the repository
 
-18 tools currently target distinct needs: image compression, image resizing, image cropping, percentage calculation, age calculation, unit conversion, EMI estimation, password generation, QR code creation, color palettes, typing speed practice, CSV/JSON conversion, word counting, character counting, case conversion, text cleanup, JSON formatting and URL slug generation.
+20 tools currently target distinct needs: PDF merging, PDF page splitting, image compression, image resizing, image cropping, percentage calculation, age calculation, unit conversion, EMI estimation, password generation, QR code creation, color palettes, typing speed practice, CSV/JSON conversion, word counting, character counting, case conversion, text cleanup, JSON formatting and URL slug generation.
 
 The six newer tools were chosen because current online-tools roundups and utility catalogues repeatedly feature QR generators, image crop/edit utilities, finance calculators and typing practice. This is directional market research, not verified keyword-volume data. Use Search Console query data to decide which topics deserve more work.
 
 ## Published supporting guides
 
+- `/pdf-merge-split-guide` — merge documents or extract PDF page ranges.
 - `/qr-code-guide` — create and safely test QR codes.
 - `/image-cropping-guide` — choose image aspect ratios for common layouts.
 - `/csv-json-guide` — understand headers, quotes and file conversion.
@@ -35,6 +36,8 @@ Each guide links to a matching tool and related pages. Keep guides updated when 
 
 | Tool page | Primary intent | Related searches to observe |
 |---|---|---|
+| /pdf-merger | merge PDF files online | combine PDF, join documents |
+| /pdf-splitter | split PDF online | extract PDF pages, split by page range |
 | /qr-code-generator | free QR code generator | QR code for URL, text QR, Wi-Fi QR |
 | /image-cropper | image cropper online | crop image square, 4:5 crop, 16:9 crop |
 | /image-compressor | image compressor | compress JPG, reduce image size, WebP compressor |
