@@ -2,6 +2,26 @@
 
 Use these short posts as a starting point. Edit them to match the community and the actual tool behavior. Disclose that FreeZilo is your project. Share only where self-promotion is allowed, and answer the question or provide the useful tip even if nobody clicks the link.
 
+## PDF Merger
+
+**Suggested visual:** Two small PDF files combining into one document. Use sample files, not confidential documents.
+
+**Post copy:**
+
+Need to combine a few PDF documents into one file? FreeZilo's PDF Merger joins multiple PDFs in the order you select. It processes documents locally in your browser, so the files are not uploaded to a FreeZilo application server. Open and check the merged document before sharing.
+
+https://frezilo.pages.dev/pdf-merger
+
+## PDF Splitter
+
+**Suggested visual:** One PDF with selected page ranges extracted into separate PDF icons.
+
+**Post copy:**
+
+Need only selected pages from a long PDF? Enter page ranges such as 1-3, 5, 8-10 and create a separate PDF for each range. FreeZilo's PDF Splitter works in your browser and keeps the original file unchanged.
+
+https://frezilo.pages.dev/pdf-splitter
+
 ## 1. QR Code Generator
 
 **Suggested visual:** A phone scanning a QR code that opens a sample public webpage. Never show a real private Wi-Fi password or personal contact detail.
