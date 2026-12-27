@@ -2,7 +2,7 @@
 
 Official website: [https://frezilo.pages.dev/](https://frezilo.pages.dev/)
 
-FreeZilo is a static website with 18 free browser-based tools for images, text, calculations, QR codes, design, finance and developer utilities.
+FreeZilo is a static website with 20 free browser-based tools for images, text, calculations, QR codes, design, finance and developer utilities.
 
 ## Cloudflare Pages deployment
 
@@ -14,6 +14,10 @@ FreeZilo is a static website with 18 free browser-based tools for images, text, 
 - Production URL: `https://frezilo.pages.dev`
 
 ## Current tools
+
+### PDF tools
+- PDF Merger
+- PDF Splitter
 
 ### Image tools
 - Image Compressor
@@ -46,6 +50,7 @@ FreeZilo is a static website with 18 free browser-based tools for images, text, 
 - Color Palette Generator
 
 ### Practical guides
+- PDF merging and page-splitting guide
 - QR code creation guide
 - Image cropping and aspect-ratio guide
 - CSV and JSON conversion guide
@@ -58,7 +63,7 @@ FreeZilo is a static website with 18 free browser-based tools for images, text, 
 - Four practical guides that link to their matching tools.
 - Keyboard focus styles, skip links, semantic landmarks and reduced-motion support.
 - Custom SVG favicon, web manifest and a branded 404 page.
-- No external UI framework, font download or runtime CDN is required. The QR code library is bundled locally; see `THIRD_PARTY_NOTICES.md` for its MIT license.
+- No external UI framework, font download or runtime CDN is required. The QR code and PDF processing libraries are bundled locally; see `THIRD_PARTY_NOTICES.md` for their license notices.
 
 ## Validation
 
